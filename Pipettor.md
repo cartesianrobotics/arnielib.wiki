@@ -17,8 +17,8 @@ Firmware is based on GRBL modified for Servo operation.
 | Command | Description | Examples |
 |------- | --------- | --------- |
 | $H | Home | |
-| G0 X<<number>> | Move plunger to specified position | G0 X0 - move to highest possible position; G0 X40 - move to the lowest possible position |
+| G0 X{number} | Move plunger to specified position | G0 X0 - move to highest possible position; G0 X40 - move to the lowest possible position |
 | M5 | Lower servo lever (Tip dropping off) | |
 | M3 S90 | Raise servo lever (normal pipetting) | | 
-| $110=<<number>> | Set speed to <specified value>, 0-1000 | $110=750 |
+| $110={number} | Set speed to {specified value}, 0-1000 | $110=750 |
 | ? | Immediately return current status | |
