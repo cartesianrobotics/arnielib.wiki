@@ -6,7 +6,7 @@ Pipettor may be:
 
 # Electronics
 
-Like others, pipettor bear its own electronics based on Arduino Uno. As of 3/4/2020, it uses classic Arduino Uno form factor with USB micro.
+Like other tools for Arnie, pipettor bear its own electronics based on Arduino Uno. As of 3/4/2020, it uses classic Arduino Uno form factor with USB micro.
 
 # Firmware
 
