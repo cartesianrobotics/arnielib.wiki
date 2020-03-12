@@ -1,0 +1,1 @@
+Procedure is described in [New pipettor introduction](https://github.com/cartesianrobotics/arnielib/blob/master/20031001_New_Pipettor_Introduction__p200.ipynb) jupyter page.
